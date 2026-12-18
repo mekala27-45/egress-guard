@@ -1,0 +1,19 @@
+{
+  "allowed_ports": [80, 443],
+  "allowed_hosts": [],
+  "denied_hosts": [
+    "metadata.google.internal",
+    "localhost",
+    "*.local",
+    "*.internal"
+  ],
+  "block_private_ips": true,
+  "block_metadata_ips": true,
+  "max_request_bytes": 131072,
+  "rate_limit_rps": 10.0,
+  "rate_limit_burst": 20.0,
+  "entropy_threshold": 4.5,
+  "min_entropy_token_len": 24,
+  "block_on_secret_leak": true,
+  "block_on_prompt_injection": true
+}
